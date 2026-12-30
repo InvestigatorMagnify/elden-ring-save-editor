@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://investigatormagnify.github.io/elden-ring-save-editor/sitemap.xml

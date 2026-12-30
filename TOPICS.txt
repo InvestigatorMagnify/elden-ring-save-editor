@@ -1,0 +1,15 @@
+elden-ring-save-editor
+elden-ring
+ring-save
+save-editor
+elden-ring-save
+ring-save-editor
+saved-profiles
+quick-restore
+comparison-view
+backup-list
+search-filter
+export-list
+elden-ring-windows
+elden-ring-tool
+elden-ring-config-editor
